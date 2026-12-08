@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T14:42:40Z",
+  "generated_at": "2026-12-08T15:12:35Z",
   "source_repo": "GISBoost/easy-GTFS-RT",
   "cities": {
     "boston": {
@@ -4323,6 +4323,37 @@
             "min_delay_sec": -900,
             "max_delay_sec": 838
           }
+        },
+        {
+          "date": "2026-12-07",
+          "release_tag": "boston-realized-2026-12",
+          "release_url": "https://github.com/GISBoost/easy-GTFS-RT/releases/tag/boston-realized-2026-12",
+          "created_at": "2026-12-08T03:24:53Z",
+          "recording_dirs": 1,
+          "observations_matched": 502057,
+          "segments_corrected": 2435372,
+          "coverage_ranges": [
+            "06:00-22:00"
+          ],
+          "status": "ok",
+          "assets": {
+            "p50": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/boston-realized-2026-12/boston_realized_2026-12-07_p50.zip",
+            "p85": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/boston-realized-2026-12/boston_realized_2026-12-07_p85.zip",
+            "static_gtfs": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/boston-realized-2026-12/boston_static_gtfs_2026-12-07.zip",
+            "diff_chart": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/boston-realized-2026-12/boston_diff_2026-12-07_p50_chart.png",
+            "diff_summary": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/boston-realized-2026-12/boston_diff_2026-12-07_p50_summary.csv",
+            "tidy_table": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/boston-realized-2026-12/boston_tidy_2026-12-07.csv.gz"
+          },
+          "delay_stats": {
+            "n_rows": 4909986,
+            "n_changed": 2590472,
+            "pct_changed": 52.76,
+            "mean_delay_sec": 16.42,
+            "mean_abs_delay_sec": 61.84,
+            "stdev_delay_sec": 123.09,
+            "min_delay_sec": -1212,
+            "max_delay_sec": 1660
+          }
         }
       ]
     },
@@ -8615,6 +8646,37 @@
             "min_delay_sec": -2233,
             "max_delay_sec": 3350
           }
+        },
+        {
+          "date": "2026-12-08",
+          "release_tag": "brisbane-realized-2026-12",
+          "release_url": "https://github.com/GISBoost/easy-GTFS-RT/releases/tag/brisbane-realized-2026-12",
+          "created_at": "2026-12-08T12:32:41Z",
+          "recording_dirs": 1,
+          "observations_matched": 862667,
+          "segments_corrected": 2264229,
+          "coverage_ranges": [
+            "06:00-22:00"
+          ],
+          "status": "ok",
+          "assets": {
+            "p50": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/brisbane-realized-2026-12/brisbane_realized_2026-12-08_p50.zip",
+            "p85": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/brisbane-realized-2026-12/brisbane_realized_2026-12-08_p85.zip",
+            "static_gtfs": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/brisbane-realized-2026-12/brisbane_static_gtfs_2026-12-08.zip",
+            "diff_chart": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/brisbane-realized-2026-12/brisbane_diff_2026-12-08_p50_chart.png",
+            "diff_summary": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/brisbane-realized-2026-12/brisbane_diff_2026-12-08_p50_summary.csv",
+            "tidy_table": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/brisbane-realized-2026-12/brisbane_tidy_2026-12-08.csv.gz"
+          },
+          "delay_stats": {
+            "n_rows": 4863162,
+            "n_changed": 2496951,
+            "pct_changed": 51.34,
+            "mean_delay_sec": 6.36,
+            "mean_abs_delay_sec": 65.21,
+            "stdev_delay_sec": 138.84,
+            "min_delay_sec": -2224,
+            "max_delay_sec": 2461
+          }
         }
       ]
     },
@@ -12847,6 +12909,37 @@
             "stdev_delay_sec": 82.01,
             "min_delay_sec": -1437,
             "max_delay_sec": 972
+          }
+        },
+        {
+          "date": "2026-12-07",
+          "release_tag": "bucharest-realized-2026-12",
+          "release_url": "https://github.com/GISBoost/easy-GTFS-RT/releases/tag/bucharest-realized-2026-12",
+          "created_at": "2026-12-07T20:20:52Z",
+          "recording_dirs": 1,
+          "observations_matched": 660276,
+          "segments_corrected": 385873,
+          "coverage_ranges": [
+            "06:00-22:00"
+          ],
+          "status": "ok",
+          "assets": {
+            "p50": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/bucharest-realized-2026-12/bucharest_realized_2026-12-07_p50.zip",
+            "p85": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/bucharest-realized-2026-12/bucharest_realized_2026-12-07_p85.zip",
+            "static_gtfs": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/bucharest-realized-2026-12/bucharest_static_gtfs_2026-12-07.zip",
+            "diff_chart": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/bucharest-realized-2026-12/bucharest_diff_2026-12-07_p50_chart.png",
+            "diff_summary": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/bucharest-realized-2026-12/bucharest_diff_2026-12-07_p50_summary.csv",
+            "tidy_table": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/bucharest-realized-2026-12/bucharest_tidy_2026-12-07.csv.gz"
+          },
+          "delay_stats": {
+            "n_rows": 1416063,
+            "n_changed": 427634,
+            "pct_changed": 30.2,
+            "mean_delay_sec": 7.61,
+            "mean_abs_delay_sec": 40.94,
+            "stdev_delay_sec": 120.94,
+            "min_delay_sec": -2237,
+            "max_delay_sec": 1972
           }
         }
       ]
@@ -19872,6 +19965,37 @@
             "min_delay_sec": -540,
             "max_delay_sec": 1096
           }
+        },
+        {
+          "date": "2026-12-07",
+          "release_tag": "gdansk-realized-2026-12",
+          "release_url": "https://github.com/GISBoost/easy-GTFS-RT/releases/tag/gdansk-realized-2026-12",
+          "created_at": "2026-12-07T21:22:46Z",
+          "recording_dirs": 1,
+          "observations_matched": 273032,
+          "segments_corrected": 1348544,
+          "coverage_ranges": [
+            "06:00-22:00"
+          ],
+          "status": "ok",
+          "assets": {
+            "p50": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/gdansk-realized-2026-12/gdansk_realized_2026-12-07_p50.zip",
+            "p85": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/gdansk-realized-2026-12/gdansk_realized_2026-12-07_p85.zip",
+            "static_gtfs": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/gdansk-realized-2026-12/gdansk_static_gtfs_2026-12-07.zip",
+            "diff_chart": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/gdansk-realized-2026-12/gdansk_diff_2026-12-07_p50_chart.png",
+            "diff_summary": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/gdansk-realized-2026-12/gdansk_diff_2026-12-07_p50_summary.csv",
+            "tidy_table": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/gdansk-realized-2026-12/gdansk_tidy_2026-12-07.csv.gz"
+          },
+          "delay_stats": {
+            "n_rows": 2283862,
+            "n_changed": 1427339,
+            "pct_changed": 62.5,
+            "mean_delay_sec": 60.41,
+            "mean_abs_delay_sec": 75.87,
+            "stdev_delay_sec": 166.63,
+            "min_delay_sec": -540,
+            "max_delay_sec": 2795
+          }
         }
       ]
     },
@@ -23334,6 +23458,37 @@
             "stdev_delay_sec": 103.45,
             "min_delay_sec": -574,
             "max_delay_sec": 2125
+          }
+        },
+        {
+          "date": "2026-12-07",
+          "release_tag": "gzm-realized-2026-12",
+          "release_url": "https://github.com/GISBoost/easy-GTFS-RT/releases/tag/gzm-realized-2026-12",
+          "created_at": "2026-12-07T21:27:30Z",
+          "recording_dirs": 1,
+          "observations_matched": 1027564,
+          "segments_corrected": 379481,
+          "coverage_ranges": [
+            "06:00-22:00"
+          ],
+          "status": "ok",
+          "assets": {
+            "p50": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/gzm-realized-2026-12/gzm_realized_2026-12-07_p50.zip",
+            "p85": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/gzm-realized-2026-12/gzm_realized_2026-12-07_p85.zip",
+            "static_gtfs": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/gzm-realized-2026-12/gzm_static_gtfs_2026-12-07.zip",
+            "diff_chart": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/gzm-realized-2026-12/gzm_diff_2026-12-07_p50_chart.png",
+            "diff_summary": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/gzm-realized-2026-12/gzm_diff_2026-12-07_p50_summary.csv",
+            "tidy_table": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/gzm-realized-2026-12/gzm_tidy_2026-12-07.csv.gz"
+          },
+          "delay_stats": {
+            "n_rows": 591525,
+            "n_changed": 415780,
+            "pct_changed": 70.29,
+            "mean_delay_sec": 60.35,
+            "mean_abs_delay_sec": 79.81,
+            "stdev_delay_sec": 141.49,
+            "min_delay_sec": -587,
+            "max_delay_sec": 2740
           }
         }
       ]
@@ -27234,6 +27389,37 @@
             "min_delay_sec": -274,
             "max_delay_sec": 4422
           }
+        },
+        {
+          "date": "2026-12-07",
+          "release_tag": "kielce-realized-2026-12",
+          "release_url": "https://github.com/GISBoost/easy-GTFS-RT/releases/tag/kielce-realized-2026-12",
+          "created_at": "2026-12-07T21:17:11Z",
+          "recording_dirs": 1,
+          "observations_matched": 89858,
+          "segments_corrected": 120603,
+          "coverage_ranges": [
+            "06:00-22:00"
+          ],
+          "status": "ok",
+          "assets": {
+            "p50": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/kielce-realized-2026-12/kielce_realized_2026-12-07_p50.zip",
+            "p85": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/kielce-realized-2026-12/kielce_realized_2026-12-07_p85.zip",
+            "static_gtfs": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/kielce-realized-2026-12/kielce_static_gtfs_2026-12-07.zip",
+            "diff_chart": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/kielce-realized-2026-12/kielce_diff_2026-12-07_p50_chart.png",
+            "diff_summary": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/kielce-realized-2026-12/kielce_diff_2026-12-07_p50_summary.csv",
+            "tidy_table": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/kielce-realized-2026-12/kielce_tidy_2026-12-07.csv.gz"
+          },
+          "delay_stats": {
+            "n_rows": 722536,
+            "n_changed": 143691,
+            "pct_changed": 19.89,
+            "mean_delay_sec": 31.37,
+            "mean_abs_delay_sec": 37.73,
+            "stdev_delay_sec": 231.83,
+            "min_delay_sec": -744,
+            "max_delay_sec": 4728
+          }
         }
       ]
     },
@@ -31101,6 +31287,37 @@
             "stdev_delay_sec": 28.95,
             "min_delay_sec": -198,
             "max_delay_sec": 815
+          }
+        },
+        {
+          "date": "2026-12-07",
+          "release_tag": "krakow-realized-2026-12",
+          "release_url": "https://github.com/GISBoost/easy-GTFS-RT/releases/tag/krakow-realized-2026-12",
+          "created_at": "2026-12-07T21:31:00Z",
+          "recording_dirs": 1,
+          "observations_matched": 570260,
+          "segments_corrected": 828965,
+          "coverage_ranges": [
+            "06:00-22:00"
+          ],
+          "status": "ok",
+          "assets": {
+            "p50": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/krakow-realized-2026-12/krakow_realized_2026-12-07_p50.zip",
+            "p85": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/krakow-realized-2026-12/krakow_realized_2026-12-07_p85.zip",
+            "static_gtfs": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/krakow-realized-2026-12/krakow_static_gtfs_2026-12-07.zip",
+            "diff_chart": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/krakow-realized-2026-12/krakow_diff_2026-12-07_p50_chart.png",
+            "diff_summary": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/krakow-realized-2026-12/krakow_diff_2026-12-07_p50_summary.csv",
+            "tidy_table": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/krakow-realized-2026-12/krakow_tidy_2026-12-07.csv.gz"
+          },
+          "delay_stats": {
+            "n_rows": 1589522,
+            "n_changed": 886661,
+            "pct_changed": 55.78,
+            "mean_delay_sec": 55.08,
+            "mean_abs_delay_sec": 61.44,
+            "stdev_delay_sec": 123.79,
+            "min_delay_sec": -278,
+            "max_delay_sec": 2462
           }
         }
       ]
@@ -35557,6 +35774,37 @@
             "min_delay_sec": -933,
             "max_delay_sec": 1256
           }
+        },
+        {
+          "date": "2026-12-07",
+          "release_tag": "lisbon-realized-2026-12",
+          "release_url": "https://github.com/GISBoost/easy-GTFS-RT/releases/tag/lisbon-realized-2026-12",
+          "created_at": "2026-12-07T22:18:42Z",
+          "recording_dirs": 1,
+          "observations_matched": 361890,
+          "segments_corrected": 1132477,
+          "coverage_ranges": [
+            "06:00-22:00"
+          ],
+          "status": "ok",
+          "assets": {
+            "p50": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/lisbon-realized-2026-12/lisbon_realized_2026-12-07_p50.zip",
+            "p85": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/lisbon-realized-2026-12/lisbon_realized_2026-12-07_p85.zip",
+            "static_gtfs": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/lisbon-realized-2026-12/lisbon_static_gtfs_2026-12-07.zip",
+            "diff_chart": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/lisbon-realized-2026-12/lisbon_diff_2026-12-07_p50_chart.png",
+            "diff_summary": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/lisbon-realized-2026-12/lisbon_diff_2026-12-07_p50_summary.csv",
+            "tidy_table": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/lisbon-realized-2026-12/lisbon_tidy_2026-12-07.csv.gz"
+          },
+          "delay_stats": {
+            "n_rows": 2463370,
+            "n_changed": 1210107,
+            "pct_changed": 49.12,
+            "mean_delay_sec": -1.21,
+            "mean_abs_delay_sec": 76.31,
+            "stdev_delay_sec": 160.37,
+            "min_delay_sec": -1532,
+            "max_delay_sec": 1770
+          }
         }
       ]
     },
@@ -39019,6 +39267,37 @@
             "min_delay_sec": -366,
             "max_delay_sec": 444
           }
+        },
+        {
+          "date": "2026-12-07",
+          "release_tag": "ljubljana-realized-2026-12",
+          "release_url": "https://github.com/GISBoost/easy-GTFS-RT/releases/tag/ljubljana-realized-2026-12",
+          "created_at": "2026-12-07T21:21:38Z",
+          "recording_dirs": 1,
+          "observations_matched": 92451,
+          "segments_corrected": 847883,
+          "coverage_ranges": [
+            "06:00-22:00"
+          ],
+          "status": "ok",
+          "assets": {
+            "p50": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/ljubljana-realized-2026-12/ljubljana_realized_2026-12-07_p50.zip",
+            "p85": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/ljubljana-realized-2026-12/ljubljana_realized_2026-12-07_p85.zip",
+            "static_gtfs": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/ljubljana-realized-2026-12/ljubljana_static_gtfs_2026-12-07.zip",
+            "diff_chart": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/ljubljana-realized-2026-12/ljubljana_diff_2026-12-07_p50_chart.png",
+            "diff_summary": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/ljubljana-realized-2026-12/ljubljana_diff_2026-12-07_p50_summary.csv",
+            "tidy_table": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/ljubljana-realized-2026-12/ljubljana_tidy_2026-12-07.csv.gz"
+          },
+          "delay_stats": {
+            "n_rows": 1528515,
+            "n_changed": 896552,
+            "pct_changed": 58.66,
+            "mean_delay_sec": 37.51,
+            "mean_abs_delay_sec": 61.19,
+            "stdev_delay_sec": 119.48,
+            "min_delay_sec": -463,
+            "max_delay_sec": 1752
+          }
         }
       ]
     },
@@ -41782,6 +42061,37 @@
             "stdev_delay_sec": 121.54,
             "min_delay_sec": -882,
             "max_delay_sec": 795
+          }
+        },
+        {
+          "date": "2026-12-06",
+          "release_tag": "lka-realized-2026-12-06-tripupdates",
+          "release_url": "https://github.com/GISBoost/easy-GTFS-RT/releases/tag/lka-realized-2026-12-06-tripupdates",
+          "created_at": "2026-12-07T15:27:31Z",
+          "recording_dirs": null,
+          "observations_matched": 4568,
+          "segments_corrected": 15478,
+          "coverage_ranges": [
+            "00:00-23:59"
+          ],
+          "status": "ok",
+          "assets": {
+            "p50": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/lka-realized-2026-12-06-tripupdates/lka_realized_2026-12-06_p50.zip",
+            "p85": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/lka-realized-2026-12-06-tripupdates/lka_realized_2026-12-06_p85.zip",
+            "static_gtfs": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/lka-realized-2026-12-06-tripupdates/lka_static_gtfs_2026-12-06.zip",
+            "diff_chart": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/lka-realized-2026-12-06-tripupdates/lka_diff_2026-12-06_p50_chart.png",
+            "diff_summary": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/lka-realized-2026-12-06-tripupdates/lka_diff_2026-12-06_p50_summary.csv",
+            "tidy_table": null
+          },
+          "delay_stats": {
+            "n_rows": 17293,
+            "n_changed": 13305,
+            "pct_changed": 76.94,
+            "mean_delay_sec": -12.2,
+            "mean_abs_delay_sec": 60.07,
+            "stdev_delay_sec": 112.16,
+            "min_delay_sec": -1020,
+            "max_delay_sec": 1020
           }
         }
       ]
@@ -46167,6 +46477,37 @@
             "min_delay_sec": -300,
             "max_delay_sec": 2499
           }
+        },
+        {
+          "date": "2026-12-07",
+          "release_tag": "lodz-realized-2026-12",
+          "release_url": "https://github.com/GISBoost/easy-GTFS-RT/releases/tag/lodz-realized-2026-12",
+          "created_at": "2026-12-07T21:20:02Z",
+          "recording_dirs": 1,
+          "observations_matched": 334539,
+          "segments_corrected": 628254,
+          "coverage_ranges": [
+            "06:00-22:00"
+          ],
+          "status": "ok",
+          "assets": {
+            "p50": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/lodz-realized-2026-12/lodz_realized_2026-12-07_p50.zip",
+            "p85": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/lodz-realized-2026-12/lodz_realized_2026-12-07_p85.zip",
+            "static_gtfs": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/lodz-realized-2026-12/lodz_static_gtfs_2026-12-07.zip",
+            "diff_chart": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/lodz-realized-2026-12/lodz_diff_2026-12-07_p50_chart.png",
+            "diff_summary": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/lodz-realized-2026-12/lodz_diff_2026-12-07_p50_summary.csv",
+            "tidy_table": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/lodz-realized-2026-12/lodz_tidy_2026-12-07.csv.gz"
+          },
+          "delay_stats": {
+            "n_rows": 1348596,
+            "n_changed": 674970,
+            "pct_changed": 50.05,
+            "mean_delay_sec": 50.58,
+            "mean_abs_delay_sec": 62.74,
+            "stdev_delay_sec": 130.41,
+            "min_delay_sec": -389,
+            "max_delay_sec": 2535
+          }
         }
       ]
     },
@@ -49136,6 +49477,37 @@
             "stdev_delay_sec": 46.66,
             "min_delay_sec": -344,
             "max_delay_sec": 647
+          }
+        },
+        {
+          "date": "2026-12-07",
+          "release_tag": "lublin-realized-2026-12",
+          "release_url": "https://github.com/GISBoost/easy-GTFS-RT/releases/tag/lublin-realized-2026-12",
+          "created_at": "2026-12-07T21:18:26Z",
+          "recording_dirs": 1,
+          "observations_matched": 210384,
+          "segments_corrected": 154994,
+          "coverage_ranges": [
+            "06:00-22:00"
+          ],
+          "status": "ok",
+          "assets": {
+            "p50": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/lublin-realized-2026-12/lublin_realized_2026-12-07_p50.zip",
+            "p85": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/lublin-realized-2026-12/lublin_realized_2026-12-07_p85.zip",
+            "static_gtfs": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/lublin-realized-2026-12/lublin_static_gtfs_2026-12-07.zip",
+            "diff_chart": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/lublin-realized-2026-12/lublin_diff_2026-12-07_p50_chart.png",
+            "diff_summary": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/lublin-realized-2026-12/lublin_diff_2026-12-07_p50_summary.csv",
+            "tidy_table": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/lublin-realized-2026-12/lublin_tidy_2026-12-07.csv.gz"
+          },
+          "delay_stats": {
+            "n_rows": 271514,
+            "n_changed": 163814,
+            "pct_changed": 60.33,
+            "mean_delay_sec": 90.31,
+            "mean_abs_delay_sec": 102.83,
+            "stdev_delay_sec": 193.79,
+            "min_delay_sec": -588,
+            "max_delay_sec": 2534
           }
         }
       ]
@@ -52597,6 +52969,37 @@
             "stdev_delay_sec": 62.08,
             "min_delay_sec": -608,
             "max_delay_sec": 1694
+          }
+        },
+        {
+          "date": "2026-12-07",
+          "release_tag": "nicosia-realized-2026-12",
+          "release_url": "https://github.com/GISBoost/easy-GTFS-RT/releases/tag/nicosia-realized-2026-12",
+          "created_at": "2026-12-07T20:19:21Z",
+          "recording_dirs": 1,
+          "observations_matched": 92351,
+          "segments_corrected": 331196,
+          "coverage_ranges": [
+            "06:00-22:00"
+          ],
+          "status": "ok",
+          "assets": {
+            "p50": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/nicosia-realized-2026-12/nicosia_realized_2026-12-07_p50.zip",
+            "p85": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/nicosia-realized-2026-12/nicosia_realized_2026-12-07_p85.zip",
+            "static_gtfs": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/nicosia-realized-2026-12/nicosia_static_gtfs_2026-12-07.zip",
+            "diff_chart": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/nicosia-realized-2026-12/nicosia_diff_2026-12-07_p50_chart.png",
+            "diff_summary": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/nicosia-realized-2026-12/nicosia_diff_2026-12-07_p50_summary.csv",
+            "tidy_table": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/nicosia-realized-2026-12/nicosia_tidy_2026-12-07.csv.gz"
+          },
+          "delay_stats": {
+            "n_rows": 742778,
+            "n_changed": 362549,
+            "pct_changed": 48.81,
+            "mean_delay_sec": 13.58,
+            "mean_abs_delay_sec": 90.31,
+            "stdev_delay_sec": 199.55,
+            "min_delay_sec": -2207,
+            "max_delay_sec": 1762
           }
         }
       ]
@@ -56864,6 +57267,37 @@
             "stdev_delay_sec": 24.68,
             "min_delay_sec": -600,
             "max_delay_sec": 900
+          }
+        },
+        {
+          "date": "2026-12-07",
+          "release_tag": "poznan-realized-2026-12",
+          "release_url": "https://github.com/GISBoost/easy-GTFS-RT/releases/tag/poznan-realized-2026-12",
+          "created_at": "2026-12-07T21:21:14Z",
+          "recording_dirs": 1,
+          "observations_matched": 406347,
+          "segments_corrected": 550787,
+          "coverage_ranges": [
+            "06:00-22:00"
+          ],
+          "status": "ok",
+          "assets": {
+            "p50": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/poznan-realized-2026-12/poznan_realized_2026-12-07_p50.zip",
+            "p85": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/poznan-realized-2026-12/poznan_realized_2026-12-07_p85.zip",
+            "static_gtfs": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/poznan-realized-2026-12/poznan_static_gtfs_2026-12-07.zip",
+            "diff_chart": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/poznan-realized-2026-12/poznan_diff_2026-12-07_p50_chart.png",
+            "diff_summary": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/poznan-realized-2026-12/poznan_diff_2026-12-07_p50_summary.csv",
+            "tidy_table": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/poznan-realized-2026-12/poznan_tidy_2026-12-07.csv.gz"
+          },
+          "delay_stats": {
+            "n_rows": 1196501,
+            "n_changed": 594210,
+            "pct_changed": 49.66,
+            "mean_delay_sec": 29.98,
+            "mean_abs_delay_sec": 42.81,
+            "stdev_delay_sec": 90.65,
+            "min_delay_sec": -654,
+            "max_delay_sec": 1222
           }
         }
       ]
@@ -61322,6 +61756,37 @@
             "min_delay_sec": -4411,
             "max_delay_sec": 1774
           }
+        },
+        {
+          "date": "2026-12-07",
+          "release_tag": "prague-realized-2026-12",
+          "release_url": "https://github.com/GISBoost/easy-GTFS-RT/releases/tag/prague-realized-2026-12",
+          "created_at": "2026-12-07T21:30:16Z",
+          "recording_dirs": 1,
+          "observations_matched": 2006256,
+          "segments_corrected": 743286,
+          "coverage_ranges": [
+            "06:00-22:00"
+          ],
+          "status": "ok",
+          "assets": {
+            "p50": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/prague-realized-2026-12/prague_realized_2026-12-07_p50.zip",
+            "p85": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/prague-realized-2026-12/prague_realized_2026-12-07_p85.zip",
+            "static_gtfs": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/prague-realized-2026-12/prague_static_gtfs_2026-12-07.zip",
+            "diff_chart": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/prague-realized-2026-12/prague_diff_2026-12-07_p50_chart.png",
+            "diff_summary": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/prague-realized-2026-12/prague_diff_2026-12-07_p50_summary.csv",
+            "tidy_table": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/prague-realized-2026-12/prague_tidy_2026-12-07.csv.gz"
+          },
+          "delay_stats": {
+            "n_rows": 1799394,
+            "n_changed": 872312,
+            "pct_changed": 48.48,
+            "mean_delay_sec": 26.45,
+            "mean_abs_delay_sec": 43.76,
+            "stdev_delay_sec": 110.14,
+            "min_delay_sec": -4144,
+            "max_delay_sec": 4509
+          }
         }
       ]
     },
@@ -64323,6 +64788,37 @@
             "min_delay_sec": -154,
             "max_delay_sec": 254
           }
+        },
+        {
+          "date": "2026-12-07",
+          "release_tag": "przemysl-realized-2026-12",
+          "release_url": "https://github.com/GISBoost/easy-GTFS-RT/releases/tag/przemysl-realized-2026-12",
+          "created_at": "2026-12-07T21:19:01Z",
+          "recording_dirs": 1,
+          "observations_matched": 15801,
+          "segments_corrected": 5870,
+          "coverage_ranges": [
+            "06:00-22:00"
+          ],
+          "status": "ok",
+          "assets": {
+            "p50": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/przemysl-realized-2026-12/przemysl_realized_2026-12-07_p50.zip",
+            "p85": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/przemysl-realized-2026-12/przemysl_realized_2026-12-07_p85.zip",
+            "static_gtfs": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/przemysl-realized-2026-12/przemysl_static_gtfs_2026-12-07.zip",
+            "diff_chart": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/przemysl-realized-2026-12/przemysl_diff_2026-12-07_p50_chart.png",
+            "diff_summary": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/przemysl-realized-2026-12/przemysl_diff_2026-12-07_p50_summary.csv",
+            "tidy_table": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/przemysl-realized-2026-12/przemysl_tidy_2026-12-07.csv.gz"
+          },
+          "delay_stats": {
+            "n_rows": 19325,
+            "n_changed": 7069,
+            "pct_changed": 36.58,
+            "mean_delay_sec": 15.41,
+            "mean_abs_delay_sec": 25.76,
+            "stdev_delay_sec": 55.87,
+            "min_delay_sec": -266,
+            "max_delay_sec": 402
+          }
         }
       ]
     },
@@ -67323,6 +67819,37 @@
             "stdev_delay_sec": 42.49,
             "min_delay_sec": -263,
             "max_delay_sec": 415
+          }
+        },
+        {
+          "date": "2026-12-07",
+          "release_tag": "radom-realized-2026-12",
+          "release_url": "https://github.com/GISBoost/easy-GTFS-RT/releases/tag/radom-realized-2026-12",
+          "created_at": "2026-12-07T21:19:19Z",
+          "recording_dirs": 1,
+          "observations_matched": 92278,
+          "segments_corrected": 68484,
+          "coverage_ranges": [
+            "06:00-22:00"
+          ],
+          "status": "ok",
+          "assets": {
+            "p50": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/radom-realized-2026-12/radom_realized_2026-12-07_p50.zip",
+            "p85": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/radom-realized-2026-12/radom_realized_2026-12-07_p85.zip",
+            "static_gtfs": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/radom-realized-2026-12/radom_static_gtfs_2026-12-07.zip",
+            "diff_chart": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/radom-realized-2026-12/radom_diff_2026-12-07_p50_chart.png",
+            "diff_summary": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/radom-realized-2026-12/radom_diff_2026-12-07_p50_summary.csv",
+            "tidy_table": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/radom-realized-2026-12/radom_tidy_2026-12-07.csv.gz"
+          },
+          "delay_stats": {
+            "n_rows": 120271,
+            "n_changed": 71787,
+            "pct_changed": 59.69,
+            "mean_delay_sec": 57.53,
+            "mean_abs_delay_sec": 71.21,
+            "stdev_delay_sec": 127.09,
+            "min_delay_sec": -459,
+            "max_delay_sec": 1065
           }
         }
       ]
@@ -71751,6 +72278,37 @@
             "min_delay_sec": -2428,
             "max_delay_sec": 1849
           }
+        },
+        {
+          "date": "2026-12-07",
+          "release_tag": "rome-realized-2026-12",
+          "release_url": "https://github.com/GISBoost/easy-GTFS-RT/releases/tag/rome-realized-2026-12",
+          "created_at": "2026-12-07T21:25:41Z",
+          "recording_dirs": 1,
+          "observations_matched": 1187870,
+          "segments_corrected": 3047653,
+          "coverage_ranges": [
+            "06:00-22:00"
+          ],
+          "status": "ok",
+          "assets": {
+            "p50": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/rome-realized-2026-12/rome_realized_2026-12-07_p50.zip",
+            "p85": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/rome-realized-2026-12/rome_realized_2026-12-07_p85.zip",
+            "static_gtfs": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/rome-realized-2026-12/rome_static_gtfs_2026-12-07.zip",
+            "diff_chart": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/rome-realized-2026-12/rome_diff_2026-12-07_p50_chart.png",
+            "diff_summary": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/rome-realized-2026-12/rome_diff_2026-12-07_p50_summary.csv",
+            "tidy_table": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/rome-realized-2026-12/rome_tidy_2026-12-07.csv.gz"
+          },
+          "delay_stats": {
+            "n_rows": 6290564,
+            "n_changed": 3334168,
+            "pct_changed": 53.0,
+            "mean_delay_sec": -88.02,
+            "mean_abs_delay_sec": 126.99,
+            "stdev_delay_sec": 237.94,
+            "min_delay_sec": -3212,
+            "max_delay_sec": 2716
+          }
         }
       ]
     },
@@ -74719,6 +75277,37 @@
             "stdev_delay_sec": 53.02,
             "min_delay_sec": -235,
             "max_delay_sec": 903
+          }
+        },
+        {
+          "date": "2026-12-07",
+          "release_tag": "rybnik-realized-2026-12",
+          "release_url": "https://github.com/GISBoost/easy-GTFS-RT/releases/tag/rybnik-realized-2026-12",
+          "created_at": "2026-12-07T21:19:42Z",
+          "recording_dirs": 1,
+          "observations_matched": 43761,
+          "segments_corrected": 15613,
+          "coverage_ranges": [
+            "06:00-22:00"
+          ],
+          "status": "ok",
+          "assets": {
+            "p50": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/rybnik-realized-2026-12/rybnik_realized_2026-12-07_p50.zip",
+            "p85": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/rybnik-realized-2026-12/rybnik_realized_2026-12-07_p85.zip",
+            "static_gtfs": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/rybnik-realized-2026-12/rybnik_static_gtfs_2026-12-07.zip",
+            "diff_chart": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/rybnik-realized-2026-12/rybnik_diff_2026-12-07_p50_chart.png",
+            "diff_summary": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/rybnik-realized-2026-12/rybnik_diff_2026-12-07_p50_summary.csv",
+            "tidy_table": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/rybnik-realized-2026-12/rybnik_tidy_2026-12-07.csv.gz"
+          },
+          "delay_stats": {
+            "n_rows": 37570,
+            "n_changed": 18837,
+            "pct_changed": 50.14,
+            "mean_delay_sec": 50.76,
+            "mean_abs_delay_sec": 64.75,
+            "stdev_delay_sec": 140.58,
+            "min_delay_sec": -571,
+            "max_delay_sec": 1642
           }
         }
       ]
@@ -78648,6 +79237,37 @@
             "stdev_delay_sec": 35.65,
             "min_delay_sec": -218,
             "max_delay_sec": 532
+          }
+        },
+        {
+          "date": "2026-12-07",
+          "release_tag": "rzeszow-realized-2026-12",
+          "release_url": "https://github.com/GISBoost/easy-GTFS-RT/releases/tag/rzeszow-realized-2026-12",
+          "created_at": "2026-12-07T21:21:32Z",
+          "recording_dirs": 1,
+          "observations_matched": 127915,
+          "segments_corrected": 129246,
+          "coverage_ranges": [
+            "06:00-22:00"
+          ],
+          "status": "ok",
+          "assets": {
+            "p50": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/rzeszow-realized-2026-12/rzeszow_realized_2026-12-07_p50.zip",
+            "p85": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/rzeszow-realized-2026-12/rzeszow_realized_2026-12-07_p85.zip",
+            "static_gtfs": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/rzeszow-realized-2026-12/rzeszow_static_gtfs_2026-12-07.zip",
+            "diff_chart": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/rzeszow-realized-2026-12/rzeszow_diff_2026-12-07_p50_chart.png",
+            "diff_summary": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/rzeszow-realized-2026-12/rzeszow_diff_2026-12-07_p50_summary.csv",
+            "tidy_table": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/rzeszow-realized-2026-12/rzeszow_tidy_2026-12-07.csv.gz"
+          },
+          "delay_stats": {
+            "n_rows": 221844,
+            "n_changed": 138451,
+            "pct_changed": 62.41,
+            "mean_delay_sec": 123.12,
+            "mean_abs_delay_sec": 133.73,
+            "stdev_delay_sec": 231.73,
+            "min_delay_sec": -697,
+            "max_delay_sec": 2423
           }
         }
       ]
@@ -83102,6 +83722,37 @@
             "min_delay_sec": -312,
             "max_delay_sec": 1181
           }
+        },
+        {
+          "date": "2026-12-07",
+          "release_tag": "sofia-realized-2026-12",
+          "release_url": "https://github.com/GISBoost/easy-GTFS-RT/releases/tag/sofia-realized-2026-12",
+          "created_at": "2026-12-07T20:24:25Z",
+          "recording_dirs": 1,
+          "observations_matched": 553197,
+          "segments_corrected": 511404,
+          "coverage_ranges": [
+            "06:00-22:00"
+          ],
+          "status": "ok",
+          "assets": {
+            "p50": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/sofia-realized-2026-12/sofia_realized_2026-12-07_p50.zip",
+            "p85": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/sofia-realized-2026-12/sofia_realized_2026-12-07_p85.zip",
+            "static_gtfs": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/sofia-realized-2026-12/sofia_static_gtfs_2026-12-07.zip",
+            "diff_chart": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/sofia-realized-2026-12/sofia_diff_2026-12-07_p50_chart.png",
+            "diff_summary": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/sofia-realized-2026-12/sofia_diff_2026-12-07_p50_summary.csv",
+            "tidy_table": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/sofia-realized-2026-12/sofia_tidy_2026-12-07.csv.gz"
+          },
+          "delay_stats": {
+            "n_rows": 695051,
+            "n_changed": 542452,
+            "pct_changed": 78.04,
+            "mean_delay_sec": 89.97,
+            "mean_abs_delay_sec": 101.57,
+            "stdev_delay_sec": 157.89,
+            "min_delay_sec": -316,
+            "max_delay_sec": 2814
+          }
         }
       ]
     },
@@ -86101,6 +86752,37 @@
             "stdev_delay_sec": 17.3,
             "min_delay_sec": -105,
             "max_delay_sec": 371
+          }
+        },
+        {
+          "date": "2026-12-07",
+          "release_tag": "suwalki-realized-2026-12",
+          "release_url": "https://github.com/GISBoost/easy-GTFS-RT/releases/tag/suwalki-realized-2026-12",
+          "created_at": "2026-12-07T21:19:50Z",
+          "recording_dirs": 1,
+          "observations_matched": 13422,
+          "segments_corrected": 9782,
+          "coverage_ranges": [
+            "06:00-22:00"
+          ],
+          "status": "ok",
+          "assets": {
+            "p50": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/suwalki-realized-2026-12/suwalki_realized_2026-12-07_p50.zip",
+            "p85": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/suwalki-realized-2026-12/suwalki_realized_2026-12-07_p85.zip",
+            "static_gtfs": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/suwalki-realized-2026-12/suwalki_static_gtfs_2026-12-07.zip",
+            "diff_chart": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/suwalki-realized-2026-12/suwalki_diff_2026-12-07_p50_chart.png",
+            "diff_summary": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/suwalki-realized-2026-12/suwalki_diff_2026-12-07_p50_summary.csv",
+            "tidy_table": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/suwalki-realized-2026-12/suwalki_tidy_2026-12-07.csv.gz"
+          },
+          "delay_stats": {
+            "n_rows": 17237,
+            "n_changed": 11025,
+            "pct_changed": 63.96,
+            "mean_delay_sec": 40.26,
+            "mean_abs_delay_sec": 50.46,
+            "stdev_delay_sec": 75.7,
+            "min_delay_sec": -153,
+            "max_delay_sec": 623
           }
         }
       ]
@@ -90620,6 +91302,37 @@
             "min_delay_sec": -480,
             "max_delay_sec": 1547
           }
+        },
+        {
+          "date": "2026-12-07",
+          "release_tag": "szczecin-realized-2026-12",
+          "release_url": "https://github.com/GISBoost/easy-GTFS-RT/releases/tag/szczecin-realized-2026-12",
+          "created_at": "2026-12-07T21:22:04Z",
+          "recording_dirs": 1,
+          "observations_matched": 219529,
+          "segments_corrected": 256540,
+          "coverage_ranges": [
+            "06:00-22:00"
+          ],
+          "status": "ok",
+          "assets": {
+            "p50": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/szczecin-realized-2026-12/szczecin_realized_2026-12-07_p50.zip",
+            "p85": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/szczecin-realized-2026-12/szczecin_realized_2026-12-07_p85.zip",
+            "static_gtfs": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/szczecin-realized-2026-12/szczecin_static_gtfs_2026-12-07.zip",
+            "diff_chart": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/szczecin-realized-2026-12/szczecin_diff_2026-12-07_p50_chart.png",
+            "diff_summary": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/szczecin-realized-2026-12/szczecin_diff_2026-12-07_p50_summary.csv",
+            "tidy_table": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/szczecin-realized-2026-12/szczecin_tidy_2026-12-07.csv.gz"
+          },
+          "delay_stats": {
+            "n_rows": 501697,
+            "n_changed": 265053,
+            "pct_changed": 52.83,
+            "mean_delay_sec": 33.53,
+            "mean_abs_delay_sec": 46.27,
+            "stdev_delay_sec": 96.5,
+            "min_delay_sec": -480,
+            "max_delay_sec": 1288
+          }
         }
       ]
     },
@@ -94449,6 +95162,37 @@
             "stdev_delay_sec": 70.79,
             "min_delay_sec": -872,
             "max_delay_sec": 1290
+          }
+        },
+        {
+          "date": "2026-12-07",
+          "release_tag": "turin-realized-2026-12",
+          "release_url": "https://github.com/GISBoost/easy-GTFS-RT/releases/tag/turin-realized-2026-12",
+          "created_at": "2026-12-07T21:21:07Z",
+          "recording_dirs": 1,
+          "observations_matched": 402,
+          "segments_corrected": 0,
+          "coverage_ranges": [
+            "06:00-22:00"
+          ],
+          "status": "ok",
+          "assets": {
+            "p50": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/turin-realized-2026-12/turin_realized_2026-12-07_p50.zip",
+            "p85": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/turin-realized-2026-12/turin_realized_2026-12-07_p85.zip",
+            "static_gtfs": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/turin-realized-2026-12/turin_static_gtfs_2026-12-07.zip",
+            "diff_chart": null,
+            "diff_summary": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/turin-realized-2026-12/turin_diff_2026-12-07_p50_summary.csv",
+            "tidy_table": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/turin-realized-2026-12/turin_tidy_2026-12-07.csv.gz"
+          },
+          "delay_stats": {
+            "n_rows": 1541736,
+            "n_changed": 0,
+            "pct_changed": 0.0,
+            "mean_delay_sec": 0,
+            "mean_abs_delay_sec": 0,
+            "stdev_delay_sec": 0.0,
+            "min_delay_sec": 0,
+            "max_delay_sec": 0
           }
         }
       ]
@@ -98934,6 +99678,37 @@
             "min_delay_sec": -499,
             "max_delay_sec": 425
           }
+        },
+        {
+          "date": "2026-12-07",
+          "release_tag": "vilnius-realized-2026-12",
+          "release_url": "https://github.com/GISBoost/easy-GTFS-RT/releases/tag/vilnius-realized-2026-12",
+          "created_at": "2026-12-07T20:19:36Z",
+          "recording_dirs": 1,
+          "observations_matched": 391522,
+          "segments_corrected": 287554,
+          "coverage_ranges": [
+            "06:00-22:00"
+          ],
+          "status": "ok",
+          "assets": {
+            "p50": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/vilnius-realized-2026-12/vilnius_realized_2026-12-07_p50.zip",
+            "p85": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/vilnius-realized-2026-12/vilnius_realized_2026-12-07_p85.zip",
+            "static_gtfs": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/vilnius-realized-2026-12/vilnius_static_gtfs_2026-12-07.zip",
+            "diff_chart": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/vilnius-realized-2026-12/vilnius_diff_2026-12-07_p50_chart.png",
+            "diff_summary": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/vilnius-realized-2026-12/vilnius_diff_2026-12-07_p50_summary.csv",
+            "tidy_table": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/vilnius-realized-2026-12/vilnius_tidy_2026-12-07.csv.gz"
+          },
+          "delay_stats": {
+            "n_rows": 408309,
+            "n_changed": 312507,
+            "pct_changed": 76.54,
+            "mean_delay_sec": 34.33,
+            "mean_abs_delay_sec": 74.4,
+            "stdev_delay_sec": 131.9,
+            "min_delay_sec": -1017,
+            "max_delay_sec": 1332
+          }
         }
       ]
     },
@@ -102730,6 +103505,37 @@
             "min_delay_sec": -780,
             "max_delay_sec": 1536
           }
+        },
+        {
+          "date": "2026-12-07",
+          "release_tag": "warszawa-realized-2026-12",
+          "release_url": "https://github.com/GISBoost/easy-GTFS-RT/releases/tag/warszawa-realized-2026-12",
+          "created_at": "2026-12-07T21:37:37Z",
+          "recording_dirs": 1,
+          "observations_matched": 1334552,
+          "segments_corrected": 5060809,
+          "coverage_ranges": [
+            "06:00-22:00"
+          ],
+          "status": "ok",
+          "assets": {
+            "p50": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/warszawa-realized-2026-12/warszawa_realized_2026-12-07_p50.zip",
+            "p85": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/warszawa-realized-2026-12/warszawa_realized_2026-12-07_p85.zip",
+            "static_gtfs": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/warszawa-realized-2026-12/warszawa_static_gtfs_2026-12-07.zip",
+            "diff_chart": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/warszawa-realized-2026-12/warszawa_diff_2026-12-07_p50_chart.png",
+            "diff_summary": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/warszawa-realized-2026-12/warszawa_diff_2026-12-07_p50_summary.csv",
+            "tidy_table": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/warszawa-realized-2026-12/warszawa_tidy_2026-12-07.csv.gz"
+          },
+          "delay_stats": {
+            "n_rows": 8125761,
+            "n_changed": 5529978,
+            "pct_changed": 68.05,
+            "mean_delay_sec": 63.26,
+            "mean_abs_delay_sec": 80.45,
+            "stdev_delay_sec": 156.07,
+            "min_delay_sec": -780,
+            "max_delay_sec": 2302
+          }
         }
       ]
     },
@@ -106036,6 +106842,37 @@
             "stdev_delay_sec": 61.98,
             "min_delay_sec": -833,
             "max_delay_sec": 1064
+          }
+        },
+        {
+          "date": "2026-12-07",
+          "release_tag": "zagreb-realized-2026-12",
+          "release_url": "https://github.com/GISBoost/easy-GTFS-RT/releases/tag/zagreb-realized-2026-12",
+          "created_at": "2026-12-07T21:23:18Z",
+          "recording_dirs": 1,
+          "observations_matched": 278861,
+          "segments_corrected": 451824,
+          "coverage_ranges": [
+            "06:00-22:00"
+          ],
+          "status": "ok",
+          "assets": {
+            "p50": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/zagreb-realized-2026-12/zagreb_realized_2026-12-07_p50.zip",
+            "p85": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/zagreb-realized-2026-12/zagreb_realized_2026-12-07_p85.zip",
+            "static_gtfs": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/zagreb-realized-2026-12/zagreb_static_gtfs_2026-12-07.zip",
+            "diff_chart": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/zagreb-realized-2026-12/zagreb_diff_2026-12-07_p50_chart.png",
+            "diff_summary": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/zagreb-realized-2026-12/zagreb_diff_2026-12-07_p50_summary.csv",
+            "tidy_table": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/zagreb-realized-2026-12/zagreb_tidy_2026-12-07.csv.gz"
+          },
+          "delay_stats": {
+            "n_rows": 872216,
+            "n_changed": 480632,
+            "pct_changed": 55.1,
+            "mean_delay_sec": 20.4,
+            "mean_abs_delay_sec": 61.96,
+            "stdev_delay_sec": 120.61,
+            "min_delay_sec": -741,
+            "max_delay_sec": 1778
           }
         }
       ]
