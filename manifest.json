@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T00:02:46Z",
+  "generated_at": "2026-12-16T15:06:18Z",
   "source_repo": "GISBoost/easy-GTFS-RT",
   "cities": {
     "boston": {
@@ -4571,6 +4571,37 @@
             "min_delay_sec": -1362,
             "max_delay_sec": 1737
           }
+        },
+        {
+          "date": "2026-12-15",
+          "release_tag": "boston-realized-2026-12",
+          "release_url": "https://github.com/GISBoost/easy-GTFS-RT/releases/tag/boston-realized-2026-12",
+          "created_at": "2026-12-16T03:22:46Z",
+          "recording_dirs": 1,
+          "observations_matched": 546162,
+          "segments_corrected": 2519389,
+          "coverage_ranges": [
+            "06:00-22:00"
+          ],
+          "status": "ok",
+          "assets": {
+            "p50": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/boston-realized-2026-12/boston_realized_2026-12-15_p50.zip",
+            "p85": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/boston-realized-2026-12/boston_realized_2026-12-15_p85.zip",
+            "static_gtfs": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/boston-realized-2026-12/boston_static_gtfs_2026-12-15.zip",
+            "diff_chart": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/boston-realized-2026-12/boston_diff_2026-12-15_p50_chart.png",
+            "diff_summary": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/boston-realized-2026-12/boston_diff_2026-12-15_p50_summary.csv",
+            "tidy_table": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/boston-realized-2026-12/boston_tidy_2026-12-15.csv.gz"
+          },
+          "delay_stats": {
+            "n_rows": 4437992,
+            "n_changed": 2678984,
+            "pct_changed": 60.36,
+            "mean_delay_sec": 31.97,
+            "mean_abs_delay_sec": 74.77,
+            "stdev_delay_sec": 135.98,
+            "min_delay_sec": -1122,
+            "max_delay_sec": 2026
+          }
         }
       ]
     },
@@ -9110,6 +9141,37 @@
             "stdev_delay_sec": 177.06,
             "min_delay_sec": -2135,
             "max_delay_sec": 3074
+          }
+        },
+        {
+          "date": "2026-12-16",
+          "release_tag": "brisbane-realized-2026-12",
+          "release_url": "https://github.com/GISBoost/easy-GTFS-RT/releases/tag/brisbane-realized-2026-12",
+          "created_at": "2026-12-16T12:33:18Z",
+          "recording_dirs": 1,
+          "observations_matched": 874307,
+          "segments_corrected": 2961184,
+          "coverage_ranges": [
+            "06:00-22:00"
+          ],
+          "status": "ok",
+          "assets": {
+            "p50": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/brisbane-realized-2026-12/brisbane_realized_2026-12-16_p50.zip",
+            "p85": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/brisbane-realized-2026-12/brisbane_realized_2026-12-16_p85.zip",
+            "static_gtfs": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/brisbane-realized-2026-12/brisbane_static_gtfs_2026-12-16.zip",
+            "diff_chart": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/brisbane-realized-2026-12/brisbane_diff_2026-12-16_p50_chart.png",
+            "diff_summary": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/brisbane-realized-2026-12/brisbane_diff_2026-12-16_p50_summary.csv",
+            "tidy_table": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/brisbane-realized-2026-12/brisbane_tidy_2026-12-16.csv.gz"
+          },
+          "delay_stats": {
+            "n_rows": 5468660,
+            "n_changed": 3241892,
+            "pct_changed": 59.28,
+            "mean_delay_sec": 12.63,
+            "mean_abs_delay_sec": 79.78,
+            "stdev_delay_sec": 169.98,
+            "min_delay_sec": -2164,
+            "max_delay_sec": 3351
           }
         }
       ]
