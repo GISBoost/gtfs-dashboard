@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T10:50:57Z",
+  "generated_at": "2026-12-27T10:59:44Z",
   "source_repo": "GISBoost/easy-GTFS-RT",
   "cities": {
     "boston": {
@@ -47765,6 +47765,37 @@
             "stdev_delay_sec": 116.35,
             "min_delay_sec": -933,
             "max_delay_sec": 348
+          }
+        },
+        {
+          "date": "2026-12-25",
+          "release_tag": "lka-realized-2026-12-25-tripupdates",
+          "release_url": "https://github.com/GISBoost/easy-GTFS-RT/releases/tag/lka-realized-2026-12-25-tripupdates",
+          "created_at": "2026-12-26T11:00:34Z",
+          "recording_dirs": null,
+          "observations_matched": 5149,
+          "segments_corrected": 10199,
+          "coverage_ranges": [
+            "00:00-23:59"
+          ],
+          "status": "ok",
+          "assets": {
+            "p50": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/lka-realized-2026-12-25-tripupdates/lka_realized_2026-12-25_p50.zip",
+            "p85": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/lka-realized-2026-12-25-tripupdates/lka_realized_2026-12-25_p85.zip",
+            "static_gtfs": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/lka-realized-2026-12-25-tripupdates/lka_static_gtfs_2026-12-25.zip",
+            "diff_chart": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/lka-realized-2026-12-25-tripupdates/lka_diff_2026-12-25_p50_chart.png",
+            "diff_summary": "https://github.com/GISBoost/easy-GTFS-RT/releases/download/lka-realized-2026-12-25-tripupdates/lka_diff_2026-12-25_p50_summary.csv",
+            "tidy_table": null
+          },
+          "delay_stats": {
+            "n_rows": 11023,
+            "n_changed": 7760,
+            "pct_changed": 70.4,
+            "mean_delay_sec": -27.78,
+            "mean_abs_delay_sec": 55.73,
+            "stdev_delay_sec": 108.83,
+            "min_delay_sec": -840,
+            "max_delay_sec": 480
           }
         }
       ]
